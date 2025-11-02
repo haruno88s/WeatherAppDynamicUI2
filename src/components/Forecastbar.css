@@ -1,0 +1,241 @@
+.infodiv {
+    margin: 0 auto;             /* remove top/bottom gaps */
+    width: 95%;
+    max-width: 380px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;     /* align content to the left */
+    color: #fff;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.currinfo {
+  display: flex;             /* enable flexbox */
+  flex-direction: column;    /* stack children vertically */
+  align-items: center;       /* center horizontally */
+  justify-content: center;   /* center vertically */
+  gap: 6px;                  /* space between temp & description */
+  width: 100%;
+  height: auto;              /* don’t force height */
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+
+.temp1 {
+  font-weight: 600;
+  font-size: 64px;
+  margin: 0;                 /* prevent <p> default margin */
+  line-height: 1;            /* prevent tall spacing */
+  color: #fff;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+
+.description {
+  font-size: 28px;
+  margin: 0;                 /* reset default <p> margin */
+  font-weight: 400;
+  color: #e0f6f6;
+}
+
+.extrainfo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;                   /* spacing between boxes */
+  margin-top: 10px;
+}
+.twoinfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px 16px;
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.1);   /* frosted look */
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+
+  min-width: 100px;
+}
+
+.abovetext {
+  font-size: 14px;
+  margin: 0;
+  color: #e0f6f6;
+  opacity: 0.8;
+}
+
+.belowtext {
+  font-size: 20px;
+  margin: 0;
+  font-weight: 600;
+  color: #fff;
+}
+
+
+/* Forecast scroll container */
+.infodiv {
+    margin: 0 auto;             /* remove top/bottom gaps */
+    width: 95%;
+    max-width: 380px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;     /* align content to the left */
+    color: #fff;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.currinfo {
+  display: flex;             /* enable flexbox */
+  flex-direction: column;    /* stack children vertically */
+  align-items: center;       /* center horizontally */
+  justify-content: center;   /* center vertically */
+  gap: 6px;                  /* space between temp & description */
+  width: 100%;
+  height: auto;              /* don’t force height */
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+
+.temp1 {
+  font-weight: 600;
+  font-size: 64px;
+  margin: 0;                 /* prevent <p> default margin */
+  line-height: 1;            /* prevent tall spacing */
+  color: #fff;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+
+.description {
+  font-size: 28px;
+  margin: 0;                 /* reset default <p> margin */
+  font-weight: 400;
+  color: #e0f6f6;
+}
+
+.extrainfo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;                   /* spacing between boxes */
+  margin-top: 10px;
+}
+.twoinfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px 16px;
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.1);   /* frosted look */
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+
+  min-width: 100px;
+}
+
+.abovetext {
+  font-size: 14px;
+  margin: 0;
+  color: #e0f6f6;
+  opacity: 0.8;
+}
+
+.belowtext {
+  font-size: 20px;
+  margin: 0;
+  font-weight: 600;
+  color: #fff;
+}
+
+
+/* Forecast scroll container */
+.mainbar {
+  margin: 12px auto 20px;
+  width: 95%;
+  max-width: 380px;
+  height: 190px;
+  border-radius: 20px;
+
+  display: flex;
+  flex-wrap: wrap;
+  scroll-snap-type: none;           /* disable aggressive snapping */
+  -webkit-overflow-scrolling: touch;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  box-sizing: border-box;
+  padding: 10px;                    /* inner padding */
+  gap: 10px;                        /* spacing between cards */
+}
+
+.cards {
+  padding: 0;
+  flex: 0 0 90px;                  /* fixed width => stable layout */
+
+  height: 45%;
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+
+  padding: 2px;
+}
+
+.cards.active {
+  background: rgba(255,255,255,0.28);
+  transform: scale(1.04);
+}
+
+.cards:hover{
+  transform: scale(1.04);
+}
+
+.cards p {
+}
+
+
+/* Text inside forecast cards */
+.date {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.temp2 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.time {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.mainbar::-webkit-scrollbar {
+    height: 6px;        
+}
+
+

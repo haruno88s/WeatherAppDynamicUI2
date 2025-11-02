@@ -1,0 +1,22 @@
+<svg width="279" height="169" viewBox="0 0 279 169" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-16" y="-16" width="311" height="201"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(8px);clip-path:url(#bgblur_0_4_8_clip_path);height:100%;width:100%"></div></foreignObject><g id="Cloud1" filter="url(#filter0_i_4_8)" data-figma-bg-blur-radius="16">
+<path d="M154 0C193.402 0 225.705 30.3846 228.762 69.001C228.841 69.0006 228.921 69 229 69C256.614 69 279 91.3858 279 119C279 146.614 256.614 169 229 169H63V168.996C62.8335 168.997 62.6668 169 62.5 169C27.9822 169 0 141.018 0 106.5C0 71.9822 27.9822 44 62.5 44C70.083 44 77.3504 45.3507 84.0752 47.8242C94.9602 19.8366 122.163 0 154 0Z" fill="url(#paint0_linear_4_8)"/>
+</g>
+<defs>
+<filter id="filter0_i_4_8" x="-16" y="-16" width="311" height="201" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="5" dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_4_8"/>
+</filter>
+<clipPath id="bgblur_0_4_8_clip_path" transform="translate(16 16)"><path d="M154 0C193.402 0 225.705 30.3846 228.762 69.001C228.841 69.0006 228.921 69 229 69C256.614 69 279 91.3858 279 119C279 146.614 256.614 169 229 169H63V168.996C62.8335 168.997 62.6668 169 62.5 169C27.9822 169 0 141.018 0 106.5C0 71.9822 27.9822 44 62.5 44C70.083 44 77.3504 45.3507 84.0752 47.8242C94.9602 19.8366 122.163 0 154 0Z"/>
+</clipPath><linearGradient id="paint0_linear_4_8" x1="140" y1="201" x2="140" y2="-18.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.9"/>
+<stop offset="1" stop-color="#DAFFFF" stop-opacity="0.7"/>
+</linearGradient>
+</defs>
+</svg>
